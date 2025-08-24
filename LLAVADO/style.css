@@ -1,0 +1,98 @@
+/* Index */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color:black; 
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 80vh;
+    padding: 10px;
+}
+
+h2 {
+    color: black;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/*--- Container ---*/
+div {
+    background-color:plum; 
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+    width: 100%;
+    max-width: 450px;
+}
+
+/*--- Form Styles ---*/
+form {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+label {
+    font-size: 14px;
+    color: #555;
+}
+
+input[type="text"] {
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    outline: none;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+input[type="text"]:focus {
+    border-color: lavender;
+    box-shadow: 0 0 8px rgba(155, 89, 182, 0.5);
+}
+
+input[type="submit"] {
+    padding: 10px;
+    background-color: plum;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+input[type="submit"]:hover {
+    background-color: #a47db5;
+    transform: scale(1.05);
+}
+
+/*--- Display Design ---*/
+.result-box {
+    background-color:plum; 
+    color: black;
+    padding: 80px;
+    border-radius: 100px;
+    box-shadow: 0 0 25px plum;
+    max-width: 450px;
+    width: 100%;
+    margin: auto;
+    text-align:center;
+    transition: 0.4s ease-in-out;
+}
+
+.result-box:hover {
+    box-shadow: 0 0 25px plum,
+                0 0 50px rgb(182, 89, 165),
+                0 0 100px rgb(215, 116, 255);
+}
